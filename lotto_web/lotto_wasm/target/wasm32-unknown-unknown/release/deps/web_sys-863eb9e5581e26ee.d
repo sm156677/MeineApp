@@ -1,0 +1,10 @@
+/workspaces/MeineApp/lotto_web/lotto_wasm/target/wasm32-unknown-unknown/release/deps/web_sys-863eb9e5581e26ee.d: /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/web-sys-0.3.83/src/lib.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/web-sys-0.3.83/src/features/mod.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/web-sys-0.3.83/src/features/gen_EventTarget.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/web-sys-0.3.83/src/features/gen_Window.rs
+
+/workspaces/MeineApp/lotto_web/lotto_wasm/target/wasm32-unknown-unknown/release/deps/libweb_sys-863eb9e5581e26ee.rlib: /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/web-sys-0.3.83/src/lib.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/web-sys-0.3.83/src/features/mod.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/web-sys-0.3.83/src/features/gen_EventTarget.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/web-sys-0.3.83/src/features/gen_Window.rs
+
+/workspaces/MeineApp/lotto_web/lotto_wasm/target/wasm32-unknown-unknown/release/deps/libweb_sys-863eb9e5581e26ee.rmeta: /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/web-sys-0.3.83/src/lib.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/web-sys-0.3.83/src/features/mod.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/web-sys-0.3.83/src/features/gen_EventTarget.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/web-sys-0.3.83/src/features/gen_Window.rs
+
+/home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/web-sys-0.3.83/src/lib.rs:
+/home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/web-sys-0.3.83/src/features/mod.rs:
+/home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/web-sys-0.3.83/src/features/gen_EventTarget.rs:
+/home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/web-sys-0.3.83/src/features/gen_Window.rs:

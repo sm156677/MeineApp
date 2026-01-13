@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lottozahlengenerator</title>
+    <style>
+        body {
+            font-family: "Times New Roman", serif;
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #fff;
+            min-height: 100vh;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            margin: 10px 0;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+        button:disabled {
+            background-color: #cccccc;
+            cursor: not-allowed;
+        }
+        #dices {
+            display: flex;
+            justify-content: space-around;
+            margin: 20px 0;
+        }
+        .dice {
+            width: 60px;
+            height: 60px;
+            border: 2px solid #333;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #fff;
+            color: #333;
+            font-size: 24px;
+            font-weight: bold;
+            transition: background-color 0.2s;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        .dice.rolling {
+            background-color: #ffeb3b;
+        }
+        @keyframes shake {
+            0% { transform: translateX(0); }
+            25% { transform: translateX(-2px); }
+            50% { transform: translateX(2px); }
+            75% { transform: translateX(-2px); }
+            100% { transform: translateX(0); }
+        }
+        #languageSwitcher {
+            margin: 10px 0;
+            text-align: right;
+        }
+        #langSelect {
+            padding: 5px;
+            font-size: 14px;
+        }
+        #history {
+            margin-top: 20px;
+            background-color: rgba(255,255,255,0.9);
+            color: #333;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        li {
+            background: #f8f9fa;
+            margin: 5px 0;
+            padding: 5px;
+            border-radius: 3px;
+        }
+        #history {
+            margin-top: 20px;
+        }
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        li {
+            background: #f8f9fa;
+            margin: 5px 0;
+            padding: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="title">Lottozahlengenerator</h1>
+    <p id="description">Generiert eine neue Lotto-Kombination (6 aus 49) ohne Duplikate und unerwünschte Muster.</p>
+    <div id="languageSwitcher">
+        <label for="langSelect">Sprache:</label>
+        <select id="langSelect">
+            <option value="de">Deutsch</option>
+            <option value="en">English</option>
+        </select>
+    </div>
+    <button id="generate">Neue Kombination generieren</button>
+    <div id="dices">
+        <div class="dice"><span class="number">-</span></div>
+        <div class="dice"><span class="number">-</span></div>
+        <div class="dice"><span class="number">-</span></div>
+        <div class="dice"><span class="number">-</span></div>
+        <div class="dice"><span class="number">-</span></div>
+        <div class="dice"><span class="number">-</span></div>
+    </div>
+    <div id="finalResult" style="display:none;"></div>
+    <div id="history">
+        <h2>Geschichte der Kombinationen:</h2>
+        <ul id="comboList"></ul>
+    </div>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>
